@@ -10,6 +10,14 @@
 2. wicd-curses
 3. right arrow on network name, enter on connect by default, fn+f10 to return to main menu
 
+
+**Surface Classification environment setup**
+This is to ensure that whatever packages need to be installed are kept in an isolated environment
+1. make a virtual environment on the jackal
+2. source the virtual environment
+3. use the requirements.txt file in this repo to download all packages with pip
+
+
 **Jackal virtual environment info**
 * environment name: surface_inspection_environment
 * activating the environment: $source surface_inspection_environment/bin/activate
