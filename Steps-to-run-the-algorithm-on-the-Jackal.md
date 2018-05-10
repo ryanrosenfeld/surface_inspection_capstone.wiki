@@ -1,3 +1,5 @@
+Note: see General Information for Operation on the Jackal for information on how to perform the steps
+
 1. ssh into the Jackal in 4 separate tabs
 2. In the first tab, start the lidar
 3. In the second tab, start the camera
