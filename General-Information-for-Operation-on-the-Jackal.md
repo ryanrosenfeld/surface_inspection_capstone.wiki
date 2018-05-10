@@ -11,7 +11,7 @@
 3. right arrow on network name, enter on connect by default, fn+f10 to return to main menu
 
 
-**Surface Classification environment setup**
+**Surface Classification environment setup**\n
 This is to ensure that whatever packages need to be installed are kept in an isolated environment
 1. make a virtual environment on the jackal
 2. source the virtual environment
